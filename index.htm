@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="input.css" />
+    <link rel="stylesheet" href="output.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet" />
+</head>
+
+<body class="!font-papasans overflow-x-hidden">
+    <div id="mob" class="w-full px-4">
+        <div class="flex justify-between items-center">
+            <img src="img/logo.webp" alt="" class="!w-[150px]">
+            <div class="flex gap-6">
+                <div>
+                    <button
+                        class="pt-[10px] pb-[10px] pr-[35px] pl-[35px] bg-[#CFEB0B] rounded-[20px] border-2 border-black">Daxil
+                        ol</button>
+                </div>
+                <div>
+                    <i onclick="toggle()" class="bi bi-list menu-icon" id="menu-open"></i>
+                    <i onclick="toggle()" class="bi hidden relative z-50 bi-x-lg menu-icon" id="menu-close"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="mob-scroll">
+        <div class="flex gap-4 overflow-x-auto whitespace-nowrap">
+            <a href="#mukafatlar" class="text-black font-bold py-2 px-4">MUKAFATLAR</a>
+            <a href="#kampaniyalar" class="text-black font-bold py-2 px-4">KAMPANIYALAR</a>
+            <a href="#main-pizza" class="text-black font-bold py-2 px-4">PIZZA</a>
+            <a href="#qelyan-alti" class="text-black font-bold py-2 px-4">QELYANALTI</a>
+            <a href="#star-pizza" class="text-black font-bold py-2 px-4">STAR PIZZA</a>
+            <a href="#pizza-party" class="text-black font-bold py-2 px-4">Pizza Party</a>
+            <a href="#pasta" class="text-black font-bold py-2 px-4">Pasta</a>
+            <a href="#papadias" class="text-black font-bold py-2 px-4">Papadias</a>
+            <a href="#salatlar" class="text-black font-bold py-2 px-4">Salatlar</a>
+        </div>
+    </div>
+
+
+    <div id="hamburger">
+        <div class="mt-[20px] text-2xl font-extrabold border-b-1 border-gray-300 pb-[20px] w-full px-4">
+            <p href="">Menyu</p>
+            <p href="">Təkliflər</p>
+            <p href="">Papa bonus</p>
+            <p href="">Papa talks</p>
+            <p href="">Haqqımızda</p>
+        </div>
+        <div class="flex items-center space-x-2 w-full px-4">
+            <i class="bi bi-globe text-[23px] !font-bold"></i>
+            <select class="w-[120px] border-none text-[18px] font-bold appearance-none">
+                <option value="az">Azərbaycan</option>
+                <option value="en">English</option>
+            </select>
+        </div>
+    </div>
+    <div id="sel" class="shadow-[0_4px_4px_-2px_rgba(0,0,0,0.2)] sticky top-0 bg-white z-30">
+        <div class="container mx-auto max-w-[1140px]">
+            <div class="flex justify-between items-center border-b-2 border-gray-200">
+                <img src="img/logo.webp" alt="" class="!w-[150px]">
+                <div class="flex items-center space-x-2">
+                    <i class="bi bi-globe text-[23px] !font-bold"></i>
+                    <select class="w-[120px] border-none text-[18px] font-bold appearance-none">
+                        <option value="az">Azərbaycan</option>
+                        <option value="en">English</option>
+                    </select>
+                </div>
+            </div>
+            <div class="flex justify-between pt-[8px]">
+                <div class="flex text-[18px] font-[900] gap-6">
+                    <a href="">Menyu</a>
+                    <a href="">Təkliflər</a>
+                    <a href="">Papa bonus</a>
+                    <a href="">Papa talks</a>
+                    <a href="">Haqqımızda</a>
+                </div>
+                <button
+                    class="pt-[10px] pb-[10px] pr-[35px] pl-[35px] bg-[#CFEB0B] rounded-[20px] border-2 border-black">Daxil
+                    ol</button>
+            </div>
+            <div class="flex text-[18px] font-[490] gap-6 pt-[20px]">
+                <a href="#mukafatlar" class="hover:bg-black hover:text-white px-2 py-1  rounded-[15px]"><i
+                        class="bi bi-star-fill"></i> MUKAFATLAR</a>
+                <a href="#kampaniyalar"
+                    class="hover:bg-black hover:text-white px-2 py-1  rounded-[15px]">KAMPANIYALAR</a>
+                <a href="#pizza" class="hover:bg-black hover:text-white px-2 py-1  rounded-[15px]">PIZZA</a>
+                <a href="#lunchlist" class="hover:bg-black hover:text-white px-2 py-1  rounded-[15px]">QELYANALTI</a>
+                <a href="#star-pizza" class="hover:bg-black hover:text-white px-2 py-1  rounded-[15px]">STAR PIZZA</a>
+                <a href="#pizzapartylist" class="hover:bg-black hover:text-white px-2 py-1 rounded-[15px]">Pizza
+                    Party</a>
+                <a href="#pasta" class="hover:bg-black hover:text-white px-2 py-1  rounded-[15px]">Pasta</a>
+                <a href="#papadiaslist" class="hover:bg-black hover:text-white px-2 py-1 rounded-[15px]">Papadias</a>
+                <a href="#salatlist" class="hover:bg-black hover:text-white px-2 py-1  rounded-[15px]">Salatlar</a>
+            </div>
+
+
+            <div class="flex text-[18px] font-[490] gap-6 pt-[10px] pb-[10px]">
+                <a href="">Desertler</a>
+                <a href="">Ickiler</a>
+                <a href="">Souslar</a>
+            </div>
+        </div>
+    </div>
+    <div id="modal-bg" class="hidden fixed inset-0 bg-[rgba(0,0,0,0.5)] z-40"></div>
+
+    <div id="modal" class="hidden fixed top-1/2 left-1/2 transform -translate-x-1/2  -translate-y-1/2 bg-white w-4/5 h-4/5 rounded-2xl z-50 overflow-y-auto shadow-xl"></div>
+
+
+
+
+
+    <div class="flex justify-between container mx-auto max-w-[1140px] ">
+        <div>
+            <div class="mx-auto px-4">
+                <p class="text-[45px] font-[900] mt-[30px] mb-[15px]">Kampaniyalar</p>
+                <div id="kamlist" class="grid grid-cols-1 ls:grid-cols-2 md:grid-cols-3 gap-4"></div>
+
+            </div>
+
+            <div class="mx-auto px-4 md:container md:max-w-[1140px]">
+                <p class="text-[45px] font-[900] mt-[30px] mb-[15px]">Pizza</p>
+                <div id="pizza" onclick="toggleMob()" class="grid grid-cols-1 ls:grid-cols-2 md:grid-cols-3 gap-4">
+                </div>
+                <div id="mobileMenu" class="mobile-menu hidden">
+                    <button onclick="closeMob()" class="close-btn">X</button>
+                </div>
+            </div>
+            <div class="mx-auto px-4 md:container md:max-w-[1140px]">
+                <p class="text-[45px] font-[900] mt-[30px] mb-[15px]">Qəlyanaltı</p>
+                <div id="lunchlist" onclick="toggleMob()" class="grid grid-cols-1 ls:grid-cols-2 md:grid-cols-3 gap-4">
+                </div>
+            </div>
+            <div class="mx-auto px-4 md:container md:max-w-[1140px]">
+                <p class="text-[45px] font-[900] mt-[30px] mb-[15px]">Pizza Party</p>
+                <div id="pizzapartylist" onclick="toggleMob()"
+                    class="grid grid-cols-1 ls:grid-cols-2 md:grid-cols-3 gap-4"></div>
+            </div>
+            <div class="mx-auto px-4 md:container md:max-w-[1140px]">
+                <p class="text-[45px] font-[900] mt-[30px] mb-[15px]">Pasta</p>
+                <div id="pasta" onclick="toggleMob()" class="grid grid-cols-1 ls:grid-cols-2 md:grid-cols-3 gap-4">
+                </div>
+            </div>
+            <div class="mx-auto px-4 md:container md:max-w-[1140px]">
+                <p class="text-[45px] font-[900] mt-[30px] mb-[15px]">Papadias</p>
+                <div id="papadiaslist" onclick="toggleMob()"
+                    class="grid grid-cols-1 ls:grid-cols-2 md:grid-cols-3 gap-4"></div>
+            </div>
+            <div class="mx-auto px-4 md:container md:max-w-[1140px]">
+                <p class="text-[45px] font-[900] mt-[30px] mb-[15px]">Salatlar</p>
+                <div id="salatlist" onclick="toggleMob()" class="grid grid-cols-1 ls:grid-cols-2 md:grid-cols-3 gap-4">
+                </div>
+            </div>
+            <div class="mx-auto px-4 md:container md:max-w-[1140px]">
+                <p class="text-[45px] font-[900] mt-[30px] mb-[15px]">Desertler</p>
+                <div id="desert" onclick="toggleMob()" class="grid grid-cols-1 ls:grid-cols-2 md:grid-cols-3 gap-4">
+                </div>
+            </div>
+            <div class="mx-auto px-4 md:container md:max-w-[1140px]">
+                <p class="text-[45px] font-[900] mt-[30px] mb-[15px]">Ickiler</p>
+                <div id="drink" onclick="toggleMob()" class="grid grid-cols-1 ls:grid-cols-2 md:grid-cols-3 gap-4">
+                </div>
+            </div>
+            <div class="mx-auto px-4 md:container md:max-w-[1140px]">
+                <p class="text-[45px] font-[900] mt-[30px] mb-[15px]">Souslar</p>
+                <div id="sous" onclick="toggleMob()" class="grid grid-cols-1 ls:grid-cols-2 md:grid-cols-3 gap-4"></div>
+            </div>
+        </div>
+        <div id="des-cat">
+            <div class="sticky top-[280px] container mx-auto max-w-[1140px] h-screen w-[380px] bg-white p-4 overflow-y-auto"
+                id="send">
+                <div
+                    class="border border-gray-300 h-[42px] flex justify-between pr-[10px] pl-[10px] rounded-[8px] mt-[20px]">
+                    <div class="flex items-center text-[#2d5d2a]">
+                        <i class="bi bi-car-front-fill mr-[10px]"></i> Catdırılma ünvanını daxil edin
+                    </div>
+                    <div class="flex items-center">
+                        <i class="bi bi-chevron-down"></i>
+                    </div>
+                </div>
+                <div id="cartContainer"
+                    class="mt-[30px] border border-gray-300 h-[170px] rounded-[16px] relative px-4 py-2 text-[#c9c9c9] flex flex-col">
+
+                    <div id="mehsullar" class="pr-1 overflow-y-hidden flex-grow" style="max-height: unset;">
+                        <div id="bos" class="flex flex-col justify-center items-center h-full">
+                            <i class="bi bi-cart text-[70px]"></i>
+                            <div class="text-center">Səbətiniz boşdur</div>
+                        </div>
+                    </div>
+
+                    <div id="yekun" class="text-right font-bold text-black bg-white pt-1 hidden"></div>
+                </div>
+
+                <div
+                    class="mt-[20px] border border-gray-300 h-[42px] flex justify-between pr-[10px] pl-[10px] rounded-[8px]">
+                    <p class="flex items-center text-gray-400">Promokodunuz varmi? Onu bura daxil edin.</p>
+                </div>
+                <button
+                    class="mt-[20px] bg-gray-300 text-white w-full h-[42px] rounded-[18px] flex items-center justify-center">
+                    SİFARİŞ TƏSDİQİNƏ KEÇİD EDİN
+                </button>
+            </div>
+
+        </div>
+
+        <div id="sendEl" class="fixed top-0 right-0  w-[100%] h-full bg-white shadow-lg p-6 hidden z-50">
+            <div class="flex justify-start">
+                <button onclick="closeMobBasket()" class="text-xl !font-extrabold text-[#2d5d2a]"><i class="bi bi-chevron-left"></i></button>
+            </div>
+            <div class="mt-6 text-center text-gray-500">
+                <div class="sticky top-[280px] container mx-auto max-w-[1140px] h-screen w-[380px] bg-white p-4 overflow-y-auto"
+                id="send">
+                <div
+                    class="border border-gray-300 h-[42px] flex justify-between pr-[10px] pl-[10px] rounded-[8px] mt-[20px]">
+                    <div class="flex items-center text-[#2d5d2a]">
+                        <i class="bi bi-car-front-fill mr-[10px]"></i> Catdırılma ünvanını daxil edin
+                    </div>
+                    <div class="flex items-center">
+                        <i class="bi bi-chevron-down"></i>
+                    </div>
+                </div>
+                <div id="cartContainer"
+                    class="mt-[30px] border border-gray-300 h-[170px] rounded-[16px] relative px-4 py-2 text-[#c9c9c9] flex flex-col">
+
+                    <div id="mehsullar" class="pr-1 overflow-y-hidden flex-grow" style="max-height: unset;">
+                        <div id="bos" class="flex flex-col justify-center items-center h-full">
+                            <i class="bi bi-cart text-[70px]"></i>
+                            <div class="text-center">Səbətiniz boşdur</div>
+                        </div>
+                    </div>
+
+                    <div id="yekun" class="text-right font-bold text-black bg-white pt-1 hidden"></div>
+                </div>
+
+                <div
+                    class="mt-[20px] border border-gray-300 h-[42px] flex justify-between pr-[10px] pl-[10px] rounded-[8px]">
+                    <p class="flex items-center text-gray-400">Promokodunuz varmi? Onu bura daxil edin.</p>
+                </div>
+                <button
+                    class="mt-[20px] bg-gray-300 text-white w-full h-[42px] rounded-[18px] flex items-center justify-center">
+                    SİFARİŞ TƏSDİQİNƏ KEÇİD EDİN
+                </button>
+            </div>           
+         </div>
+        </div>
+
+        <div id="bottomCart" onclick="toggleMobBasket()" class="fixed bottom-0 left-0 right-0 h-15 bg-green-800 text-white px-6 py-4 flex items-center justify-between z-40 hidden  md:hidden">
+            <div class="flex items-center gap-2">
+                <i class="bi bi-basket text-xl"></i>
+                <span id="cartCount">0</span>
+            </div>
+            <div class="font-bold text-lg" id="cartTotal">0.00 AZN</div>
+        </div>
+
+</div>
+
+    <footer class="bg-[#20c997]">
+        <div class="border-b-2 border-white">
+            <div class="container mx-auto max-w-[1140px] px-4 text-white pt-[30px]">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
+                    <div>
+                        <p class="font-extrabold text-[20px] md:text-[25px]">Şirkətimiz</p>
+                        <p>Haqqımızda</p>
+                        <p>Restoranlar</p>
+                        <p>İnqrediyentlər</p>
+                        <p>Papa Bonus</p>
+                        <p>Papa Talk</p>
+                    </div>
+
+                    <div>
+                        <p class="font-extrabold text-[20px] md:text-[25px]">Dəstək</p>
+                        <p>Bizimlə əlaqə saxlayın</p>
+                        <p>Qeydiyyatdan keçin</p>
+                        <p>Sual-Cavab</p>
+                        <p>Bizim dəstəyimiz</p>
+                    </div>
+
+                    <div class="col-span-2 md:col-span-1 mt-4 md:mt-0">
+                        <input class="bg-white text-gray-500 p-[10px] rounded-[5px] w-full md:w-[250px]" type="text"
+                            placeholder="E-poçt ünvanını daxil et"> <br>
+                        <button class="w-full md:w-[120px] p-[10px] bg-black rounded-[5px] mt-[10px]">Abunə
+                            olun</button>
+                    </div>
+                </div>
+            </div>
+
+            <div
+                class="container mx-auto max-w-[1140px] px-4 flex flex-col md:flex-row justify-between items-center mt-6 text-white">
+                <p class="text-[20px] md:text-[30px] font-extrabold text-center md:text-left">
+                    Daha yaxşı inqrediyentlər. Daha yaxşı pizza.
+                </p>
+                <img class="w-[100px] md:w-[120px] mt-4 md:mt-0" src="img/Papa-Johns-Pizza-Logo.png" alt="">
+            </div>
+        </div>
+
+        <div class="flex gap-[15px] container mx-auto max-w-[1140px] px-4 text-white mt-[10px]">
+            <p>Məxfilik</p>
+            <p>siyasəti</p>
+            <p>Kuki</p>
+            <p>Şərtlər və Qaydalar</p>
+            <p>Xəritə</p>
+        </div>
+
+        <div class="flex gap-5 container mx-auto max-w-[1140px] px-4 mt-[20px]">
+            <img src="img/fimg1.png" alt="">
+        </div>
+
+        <div class="container mx-auto max-w-[1140px] px-4 mt-[20px] text-white">
+            <p>Mümkün ödəniş üsulları:</p>
+            <img class="mt-[25px]" src="img/last.png" alt="">
+        </div>
+
+        <div class="container mx-auto max-w-[1140px] px-4 mt-[30px] text-white pb-[20px]">
+            <p>©2024 Papa Johns International, Inc. Bütün hüquqlar qorunur. Məhsulların qiymətləri dəyişə bilər. İçkilər
+                ilə bağlı bütün ticarət nişanları təchizatçı tərəfdaşlarımızın qeydiyyatlı ticarət nişanlarıdır. Bəzi
+                təkliflər bir neçə pizzaların alınmasını tələb edir. Bəzi təkliflər yalnız onlayn mövcuddur.
+                Kampaniyalar, kombo və endirimlər eyni zamanda istifadə edilə və toplana bilməz. Saytda göstərilən
+                məhsulların şəkli həmin məhsulun real görünüşündən fərqlənə bilər. Sifarişlər təyin olunmuş çatdırılma
+                sahəsində yerinə yetirilir. Çatdırılma 10 AZN-dən sifariş etdikdə həyata keçirilir.</p>
+        </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
